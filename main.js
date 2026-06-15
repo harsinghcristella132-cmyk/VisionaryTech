@@ -314,9 +314,10 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
 
-    // 3. Contact Form Submission Mock
+    // 3. Contact Form Submission
     const contactForm = document.getElementById('main-contact-form');
     const formSuccess = document.getElementById('form-success');
+    const formError = document.getElementById('form-error');
     
     if (contactForm) {
         contactForm.addEventListener('submit', (e) => {
@@ -327,27 +328,35 @@ document.addEventListener('DOMContentLoaded', () => {
             const originalText = submitBtn.textContent;
             submitBtn.textContent = 'Envoi en cours...';
             submitBtn.disabled = true;
+            formSuccess?.classList.add('hidden');
+            formError?.classList.add('hidden');
 
             // Fetch API Call to FormSubmit
-            fetch(contactForm.action, {
+            fetch(contactForm.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
                 method: "POST",
                 body: new FormData(contactForm),
                 headers: {
                     'Accept': 'application/json'
                 }
             }).then(response => {
+                if (!response.ok) {
+                    throw new Error('FormSubmit error');
+                }
+
                 contactForm.reset();
-                formSuccess.classList.remove('hidden');
+                formSuccess?.classList.remove('hidden');
                 submitBtn.textContent = originalText;
                 submitBtn.disabled = false;
                 
                 // Hide success message after 5 seconds
                 setTimeout(() => {
-                    formSuccess.classList.add('hidden');
+                    formSuccess?.classList.add('hidden');
                 }, 5000);
             }).catch(error => {
                 console.error(error);
-                submitBtn.textContent = "Erreur, réessayer";
+                formSuccess?.classList.add('hidden');
+                formError?.classList.remove('hidden');
+                submitBtn.textContent = "Erreur, veuillez réessayer";
                 submitBtn.disabled = false;
             });
         });

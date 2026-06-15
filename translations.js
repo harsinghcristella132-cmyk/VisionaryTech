@@ -135,6 +135,7 @@ const translations = {
         fm_p4: "Comment pouvons-nous vous aider ?",
         fm_btn: "Envoyer la demande",
         fm_succ: "Message envoyé avec succès ! Nous vous recontacterons très vite.",
+        fm_err: "Une erreur est survenue. Veuillez réessayer l'envoi.",
         trial_title_prefix: "Demandez votre ",
         trial_title_highlight: "essai gratuit",
         trial_desc: "Remplissez ce formulaire pour accéder à une version d'essai de DataXtrak et découvrir comment l'IA peut révolutionner votre traitement documentaire.",
@@ -157,6 +158,7 @@ const translations = {
         trial_f_volume_opt_gt500: "Plus de 500",
         trial_f_submit: "Demander l'essai gratuit",
         trial_success_title: "✅ Demande envoyée avec succès !",
+        trial_error_title: "Une erreur est survenue. Veuillez réessayer l'envoi.",
         trial_success_desc: "Nous vous contacterons très vite pour activer votre essai gratuit de DataXtrak.",
         trial_success_close: "Fermer",
         
@@ -310,6 +312,7 @@ const translations = {
         fm_p4: "How can we help you?",
         fm_btn: "Send Request",
         fm_succ: "Message sent successfully! We will contact you shortly.",
+        fm_err: "An error occurred. Please try sending the form again.",
         trial_title_prefix: "Request your ",
         trial_title_highlight: "free trial",
         trial_desc: "Fill out this form to access a trial version of DataXtrak and discover how AI can transform your document processing.",
@@ -332,6 +335,7 @@ const translations = {
         trial_f_volume_opt_gt500: "More than 500",
         trial_f_submit: "Request free trial",
         trial_success_title: "✅ Request sent successfully!",
+        trial_error_title: "An error occurred. Please try sending the form again.",
         trial_success_desc: "We will contact you shortly to activate your free DataXtrak trial.",
         trial_success_close: "Close",
         

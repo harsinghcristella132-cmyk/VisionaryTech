@@ -1321,6 +1321,16 @@ h4 {
     text-align: center;
 }
 
+.form-error {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+    border: 1px solid rgba(239, 68, 68, 0.25);
+    border-radius: var(--radius-sm);
+    text-align: center;
+}
+
 .hidden {
     display: none;
 }
@@ -1411,8 +1421,17 @@ h4 {
 /* Footer */
 .footer {
     border-top: 1px solid var(--border-color);
-    padding: 4rem 0 2rem;
+    padding: 4rem 0 0;
     background: #000;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+}
+
+.footer-container {
+    width: 100%;
+    max-width: none;
+    padding-left: clamp(1.5rem, 5vw, 5rem);
+    padding-right: clamp(1.5rem, 5vw, 5rem);
 }
 
 .footer-grid {
@@ -1482,11 +1501,16 @@ h4 {
     text-align: center;
 }
 
+.footer-bottom p {
+    margin: 0;
+    line-height: 1.2;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
     .footer {
         text-align: center;
-        padding: 3rem 0 2rem;
+        padding: 3rem 0 0;
     }
 
     .footer-grid {
